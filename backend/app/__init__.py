@@ -9,11 +9,11 @@ from app.services.dataset_loader import DatasetRepository
 
 
 def create_app(config_class=Config, test_config=None) -> Flask:
-    base_dir = Path(__file__).resolve().parent.parent
+    project_root = Path(__file__).resolve().parent.parent.parent
     app = Flask(
         __name__,
-        template_folder=str(base_dir / "templates"),
-        static_folder=str(base_dir / "static"),
+        template_folder=str(project_root / "frontend" / "templates"),
+        static_folder=str(project_root / "frontend" / "static"),
     )
     app.config.from_object(config_class)
     if test_config:

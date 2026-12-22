@@ -42,7 +42,7 @@ The workbook contains 6 sheets across 3 hackathon tracks:
 
 ### 1. Install Dependencies
 ```bash
-pip install -r requirements.txt
+pip install -r backend/requirements.txt
 ```
 
 ### 2. Configure Environment Variables
@@ -58,7 +58,7 @@ Required for live AI transcription, extraction, and follow-up drafts:
 
 ### 3. Run the Server
 ```bash
-python run.py
+python backend/run.py
 ```
 Open `http://127.0.0.1:5000` in your browser.
 
